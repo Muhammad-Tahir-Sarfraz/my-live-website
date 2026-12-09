@@ -1,0 +1,19 @@
+/* Delicious Burger (restaurant) – project card styles */
+.project-restaurant {
+  --project-accent: #8a1c14;
+}
+
+/* The mockup images have a white background, so keep the image area white. */
+.project-restaurant .project-card__image {
+  background: #fff;
+}
+
+/* Button takes this project's brand colour on hover. */
+.project-restaurant .project-card__btn:hover {
+  background: var(--project-accent);
+}
+
+/* Thin brand-colour line at the top of the card. */
+.project-restaurant {
+  border-top: 3px solid var(--project-accent);
+}

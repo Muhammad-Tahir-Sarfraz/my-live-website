@@ -1,0 +1,19 @@
+/* Urban Jungle Co. – project card styles */
+.project-urban-jungle {
+  --project-accent: #6aa121;
+}
+
+/* The mockup images have a white background, so keep the image area white. */
+.project-urban-jungle .project-card__image {
+  background: #fff;
+}
+
+/* Button takes this project's brand colour on hover. */
+.project-urban-jungle .project-card__btn:hover {
+  background: var(--project-accent);
+}
+
+/* Thin brand-colour line at the top of the card. */
+.project-urban-jungle {
+  border-top: 3px solid var(--project-accent);
+}

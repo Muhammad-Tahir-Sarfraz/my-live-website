@@ -1,0 +1,19 @@
+/* Markia Marketing Agency – project card styles */
+.project-markia {
+  --project-accent: #6d28d9;
+}
+
+/* The mockup images have a white background, so keep the image area white. */
+.project-markia .project-card__image {
+  background: #fff;
+}
+
+/* Button takes this project's brand colour on hover. */
+.project-markia .project-card__btn:hover {
+  background: var(--project-accent);
+}
+
+/* Thin brand-colour line at the top of the card. */
+.project-markia {
+  border-top: 3px solid var(--project-accent);
+}

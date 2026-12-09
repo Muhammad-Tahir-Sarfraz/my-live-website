@@ -1,0 +1,20 @@
+/* About page – hero section styles */
+
+/* Mobile: the hero image comes FIRST (on top), text below it. */
+.about-hero__media {
+  order: -1;
+}
+
+/* Desktop (2 columns): text on the left, image on the right, as before. */
+@media (min-width: 1024px) {
+  .about-hero__media {
+    order: 0;
+  }
+}
+
+/* The white "Associate Degree" badge hangs below the image; keep room for it on mobile. */
+@media (max-width: 1023px) {
+  .about-hero__media {
+    margin-bottom: 0.75rem;
+  }
+}

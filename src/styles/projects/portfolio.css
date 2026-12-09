@@ -1,0 +1,19 @@
+/* Personal Portfolio – project card styles */
+.project-portfolio {
+  --project-accent: #111111;
+}
+
+/* The mockup images have a white background, so keep the image area white. */
+.project-portfolio .project-card__image {
+  background: #fff;
+}
+
+/* Button takes this project's brand colour on hover. */
+.project-portfolio .project-card__btn:hover {
+  background: var(--project-accent);
+}
+
+/* Thin brand-colour line at the top of the card. */
+.project-portfolio {
+  border-top: 3px solid var(--project-accent);
+}

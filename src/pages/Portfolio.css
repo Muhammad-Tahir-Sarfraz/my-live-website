@@ -1,0 +1,13 @@
+/* Portfolio page – hero section styles */
+
+/* Mobile: the hero image comes FIRST (on top), text below it. */
+.portfolio-hero__media {
+  order: -1;
+}
+
+/* Desktop (2 columns): text on the left, image on the right, as before. */
+@media (min-width: 1024px) {
+  .portfolio-hero__media {
+    order: 0;
+  }
+}
